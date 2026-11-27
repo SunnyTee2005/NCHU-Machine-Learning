@@ -2,3 +2,4 @@
 .ipynb_checkpoints/
 __pycache__/
 *.icloud
+final-project/student_dataset/cifar_train.npz
